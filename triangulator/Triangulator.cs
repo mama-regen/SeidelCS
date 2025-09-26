@@ -10,7 +10,7 @@ namespace SeidelTest.triangulator
         private List<Triangle> Tris = new List<Triangle>();
         private List<Edge> Edges = new List<Edge>();
 
-        public static List<Triangle> Triangulate(List<List<Vector2>> room)
+        public static List<Triangle> Triangulate(IEnumerable<IEnumerable<Vector2>> room)
         {
             var self = new Triangulator();
             var idx = 0;
